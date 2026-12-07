@@ -1,0 +1,91 @@
+----------0000---------------------------------------
+check50 cs50/problems/2022/python/indoor
+submit50 cs50/problems/2022/python/indoor
+check50 cs50/problems/2022/python/playback
+submit50 cs50/problems/2022/python/playback
+check50 cs50/problems/2022/python/faces
+submit50 cs50/problems/2022/python/faces
+check50 cs50/problems/2022/python/einstein
+submit50 cs50/problems/2022/python/einstein
+check50 cs50/problems/2022/python/tip
+submit50 cs50/problems/2022/python/tip
+----------1111--------------------------------------
+check50 cs50/problems/2022/python/deep
+submit50 cs50/problems/2022/python/deep
+check50 cs50/problems/2022/python/bank
+submit50 cs50/problems/2022/python/bank
+check50 cs50/problems/2022/python/extensions
+submit50 cs50/problems/2022/python/extensions
+check50 cs50/problems/2022/python/interpreter
+submit50 cs50/problems/2022/python/interpreter
+check50 cs50/problems/2022/python/meal
+submit50 cs50/problems/2022/python/meal
+---------2222-----------------------------------
+check50 cs50/problems/2022/python/camel
+submit50 cs50/problems/2022/python/camel
+check50 cs50/problems/2022/python/coke
+submit50 cs50/problems/2022/python/coke
+check50 cs50/problems/2022/python/twttr
+submit50 cs50/problems/2022/python/twttr
+check50 cs50/problems/2022/python/plates
+submit50 cs50/problems/2022/python/plates
+check50 cs50/problems/2022/python/nutrition
+submit50 cs50/problems/2022/python/nutrition
+----------3333-----------------------------
+check50 cs50/problems/2022/python/fuel
+submit50 cs50/problems/2022/python/fuel
+check50 cs50/problems/2022/python/taqueria
+submit50 cs50/problems/2022/python/taqueria
+check50 cs50/problems/2022/python/grocery
+submit50 cs50/problems/2022/python/grocery
+check50 cs50/problems/2022/python/outdated
+submit50 cs50/problems/2022/python/outdated
+---------4444---------------------
+check50 cs50/problems/2022/python/emojize
+submit50 cs50/problems/2022/python/emojize
+check50 cs50/problems/2022/python/figlet
+submit50 cs50/problems/2022/python/figlet
+check50 cs50/problems/2022/python/adieu
+submit50 cs50/problems/2022/python/adieu
+check50 cs50/problems/2022/python/game
+submit50 cs50/problems/2022/python/game
+check50 cs50/problems/2022/python/professor
+submit50 cs50/problems/2022/python/professor
+check50 cs50/problems/2022/python/bitcoin
+submit50 cs50/problems/2022/python/bitcoin
+-----------5555-----------------
+check50 cs50/problems/2022/python/tests/twttr
+submit50 cs50/problems/2022/python/tests/twttr
+check50 cs50/problems/2022/python/tests/bank
+submit50 cs50/problems/2022/python/tests/bank
+check50 cs50/problems/2022/python/tests/plates
+submit50 cs50/problems/2022/python/tests/plates
+check50 cs50/problems/2022/python/tests/fuel
+submit50 cs50/problems/2022/python/tests/fuel
+-------------6666-----------------------
+check50 cs50/problems/2022/python/lines
+submit50 cs50/problems/2022/python/lines
+check50 cs50/problems/2022/python/pizza
+submit50 cs50/problems/2022/python/pizza
+check50 cs50/problems/2022/python/scourgify
+submit50 cs50/problems/2022/python/scourgify
+check50 cs50/problems/2022/python/shirt
+submit50 cs50/problems/2022/python/shirt
+-------------7777--------------------
+check50 cs50/problems/2022/python/numb3rs
+submit50 cs50/problems/2022/python/numb3rs
+check50 cs50/problems/2022/python/watch
+submit50 cs50/problems/2022/python/watch
+check50 cs50/problems/2022/python/working
+submit50 cs50/problems/2022/python/working
+check50 cs50/problems/2022/python/um
+submit50 cs50/problems/2022/python/um
+check50 cs50/problems/2022/python/response
+submit50 cs50/problems/2022/python/response
+---------------8888--------------------
+check50 cs50/problems/2022/python/seasons
+submit50 cs50/problems/2022/python/seasons
+check50 cs50/problems/2022/python/jar
+submit50 cs50/problems/2022/python/jar
+check50 cs50/problems/2022/python/shirtificate
+submit50 cs50/problems/2022/python/shirtificate
